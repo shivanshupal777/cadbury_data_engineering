@@ -1,0 +1,5 @@
+dataset_name,total_records,missing_values,duplicate_records
+products,50,1,1
+retailers,100,4,1
+sales,1000,12,10
+inventory,150,2,2
